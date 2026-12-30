@@ -1,0 +1,6 @@
+{
+  "name": "EGYXOS",
+  "description": "Discover Ancient Egypt — an interactive tourism and cultural heritage guide to Egypt's archaeological sites, Egyptian Arabic expressions, hieroglyphics, and practical visitor information.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

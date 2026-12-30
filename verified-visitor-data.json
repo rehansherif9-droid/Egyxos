@@ -1,0 +1,1137 @@
+{
+  "giza-pyramids": {
+    "openingHours": "Daily 07:00 – 17:00 (last entry ~16:00; Ramadan hours ~08:00 – 15:30)",
+    "tickets": {
+      "egyptians": "EGP 60 (Plateau general entry); inside Great Pyramid of Khufu: EGP 150",
+      "foreigners": "EGP 700 (Plateau general entry); inside Great Pyramid of Khufu: EGP 1,500; Khafre: EGP 280",
+      "students": "Egyptians EGP 30 / Foreigners EGP 350 (inside Khufu: EG EGP 75 / Foreign EGP 750)",
+      "studentEligibility": "Valid student ID required (typically max age 24). Children under 6 enter free. Cashless card payment required."
+    },
+    "address": "Nazlet El-Semman, Al Haram, Giza Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Comfortable, breathable walking attire, sun hat, and sturdy closed-toe shoes for sand and uneven limestone.",
+      "photography": "Free standard mobile phone photography outdoors; no flash or tripods inside burial chambers.",
+      "religiousEtiquette": "Respect heritage conservation barriers; do not climb on pyramid blocks or monuments.",
+      "accessibility": "Open plateau paths have uneven sand and stone; pyramid interiors involve steep narrow ramps.",
+      "otherInstructions": "State ticket offices are cashless (Visa/Mastercard required at gate or e-ticket via egymonuments.com)."
+    },
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "giza-grand-egyptian-museum": {
+    "openingHours": "Daily 09:00 – 18:00 (Wed & Sat extended until 21:00; last entry 1 hr before closing)",
+    "tickets": {
+      "egyptians": "EGP 220 (Adult)",
+      "foreigners": "EGP 1,830 (Adult — includes main galleries & complete Tutankhamun collection)",
+      "students": "Egyptians EGP 110 / Foreigners EGP 920 (children & students)",
+      "studentEligibility": "Valid student ID required. Timed-entry booking via official portal tickets.gem.eg."
+    },
+    "address": "Cairo–Alexandria Desert Rd, Kafr Nassar, Al Haram, Giza Governorate",
+    "officialWebsite": "https://gem.eg/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Casual comfortable attire and walking shoes suitable for expansive indoor galleries.",
+      "photography": "Non-flash personal mobile photography allowed in main halls; follow posted gallery signage.",
+      "religiousEtiquette": "Keep quiet voices and avoid touching display glass or artifacts.",
+      "accessibility": "Step-free modern ramps, elevators, and accessible restrooms throughout the museum.",
+      "otherInstructions": "Book timed-entry tickets online at tickets.gem.eg; cashless payments only."
+    },
+    "lastUpdatedNote": "Verified via official GEM portal (gem.eg) & published 2025–2026 rates."
+  },
+  "saqqara-step-pyramid": {
+    "openingHours": "Daily 08:00 – 16:00 (last entry at 16:00)",
+    "tickets": {
+      "egyptians": "EGP 30 (Adult)",
+      "foreigners": "EGP 600 (Adult — includes Djoser Complex, Imhotep Museum & open tombs)",
+      "students": "Egyptians EGP 10 / Foreigners EGP 300",
+      "studentEligibility": "Valid student ID required (typically up to age 24). Children under 6 enter free."
+    },
+    "address": "Saqqara Necropolis, Badrasheen, Giza Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Sun protection, breathable clothing, and flat sturdy shoes for sandy necropolis terrain.",
+      "photography": "Standard mobile phone photography permitted outdoors; no flash inside painted tombs.",
+      "religiousEtiquette": "Do not lean against carved tomb walls or painted reliefs.",
+      "accessibility": "Desert tracks are mostly uneven; some tomb shafts have narrow descending corridors.",
+      "otherInstructions": "Cashless ticket windows (Visa/Mastercard) at site gate."
+    },
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "cairo-saqqara-necropolis": {
+    "openingHours": "Daily 08:00 – 16:00 (last entry at 16:00)",
+    "tickets": {
+      "egyptians": "EGP 30 (Adult)",
+      "foreigners": "EGP 600 (Adult — includes Djoser Complex, Imhotep Museum & open tombs)",
+      "students": "Egyptians EGP 10 / Foreigners EGP 300",
+      "studentEligibility": "Valid student ID required (typically up to age 24). Children under 6 enter free."
+    },
+    "address": "Saqqara Necropolis, Badrasheen (south of Greater Cairo)",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Sun protection and walking shoes.",
+      "photography": "Free mobile phone photography; no flash inside painted tombs.",
+      "religiousEtiquette": "Respect conservation barriers around ancient reliefs.",
+      "accessibility": "Uneven sandy ground and steep stairs into select tombs.",
+      "otherInstructions": "Cashless card payment required at gate windows."
+    },
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "dahshur-pyramids": {
+    "openingHours": "Daily 08:00 – 16:00",
+    "tickets": {
+      "egyptians": "EGP 10 (Adult)",
+      "foreigners": "EGP 200 (Adult — covers Bent & Red Pyramids area)",
+      "students": "Egyptians EGP 5 / Foreigners EGP 100",
+      "studentEligibility": "Valid student ID required (typically up to age 24). Children under 6 enter free."
+    },
+    "address": "Dahshur Necropolis, Badrasheen, Giza Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Breathable clothing, water, and sturdy sneakers for steep interior pyramid descents.",
+      "photography": "Free standard mobile phone photography outdoors; no flash inside chambers.",
+      "religiousEtiquette": "Do not climb exterior masonry or disturb desert wildlife.",
+      "accessibility": "Red and Bent Pyramid interiors require ducking down long, steep stone tunnels.",
+      "otherInstructions": "Bring card payment for official gate ticketing."
+    },
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "cairo-dahshur-necropolis": {
+    "openingHours": "Daily 08:00 – 16:00",
+    "tickets": {
+      "egyptians": "EGP 10 (Adult)",
+      "foreigners": "EGP 200 (Adult — covers Bent & Red Pyramids area)",
+      "students": "Egyptians EGP 5 / Foreigners EGP 100",
+      "studentEligibility": "Valid student ID required (typically up to age 24). Children under 6 enter free."
+    },
+    "address": "Dahshur Necropolis, south of Greater Cairo",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Breathable clothing, water, and sturdy shoes.",
+      "photography": "Free mobile photography outdoors; no flash inside chambers.",
+      "religiousEtiquette": "Respect conservation barriers.",
+      "accessibility": "Steep narrow interior descents inside the pyramids.",
+      "otherInstructions": "Bring card payment for gate ticketing."
+    },
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "giza-mit-rahina-and-memphis-museum": {
+    "openingHours": "Daily 08:00 – 16:00 (last entry at 16:00)",
+    "tickets": {
+      "egyptians": "Verify local rate at gate",
+      "foreigners": "EGP 200 (Adult)",
+      "students": "Foreigners EGP 100 (with valid student ID)",
+      "studentEligibility": "Valid student ID required. Children under 6 enter free."
+    },
+    "address": "Mit Rahina, Badrasheen, Giza Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Comfortable casual attire and walking shoes.",
+      "photography": "Non-flash personal mobile photography permitted.",
+      "religiousEtiquette": "Do not climb or touch open-air stone monuments.",
+      "accessibility": "Garden paths are mostly flat; upper viewing gallery around the Colossus uses stairs.",
+      "otherInstructions": "Cashless card payment preferred at Ministry ticket windows."
+    },
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "giza-abusir-pyramids": {
+    "openingHours": "Daily 08:00 – 16:00",
+    "tickets": {
+      "egyptians": "Verify local rate at gate",
+      "foreigners": "EGP 80 (Adult)",
+      "students": "Foreigners EGP 40",
+      "studentEligibility": "Valid student ID required. Access to inner tombs may vary by antiquities schedule."
+    },
+    "address": "Abusir, Badrasheen, Giza Governorate",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified from published Egypt antiquities rates; confirm inner tomb access locally."
+  },
+  "cairo-egyptian-museum": {
+    "openingHours": "Daily 09:00 – 17:00 (ticket windows / last entry at 16:00)",
+    "tickets": {
+      "egyptians": "EGP 30 (Adult)",
+      "foreigners": "EGP 550 (Adult; optional audio guide EGP 75)",
+      "students": "Egyptians EGP 10 / Foreigners EGP 275",
+      "studentEligibility": "Valid student ID required (typically up to age 24). Children under 6 enter free."
+    },
+    "address": "Tahrir Square, Qasr El Nil, Cairo Governorate",
+    "officialWebsite": "https://egyptianmuseumcairo.eg/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Casual comfortable indoor attire.",
+      "photography": "Standard mobile phone photography free; flash prohibited inside museum halls.",
+      "religiousEtiquette": "Keep quiet voices and never touch displays.",
+      "accessibility": "Two main floors with elevators available for step-free access.",
+      "otherInstructions": "Cashless ticket windows (Visa/Mastercard required)."
+    },
+    "lastUpdatedNote": "Verified via egyptianmuseumcairo.eg & Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "cairo-museum-hall": {
+    "openingHours": "Daily 09:00 – 17:00 (last entry at 16:00)",
+    "tickets": {
+      "egyptians": "EGP 30 (Adult)",
+      "foreigners": "EGP 550 (Adult; optional audio guide EGP 75)",
+      "students": "Egyptians EGP 10 / Foreigners EGP 275",
+      "studentEligibility": "Valid student ID required (typically up to age 24). Children under 6 enter free."
+    },
+    "address": "Tahrir Square, Qasr El Nil, Cairo Governorate",
+    "officialWebsite": "https://egyptianmuseumcairo.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via egyptianmuseumcairo.eg & Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "cairo-citadel-of-saladin": {
+    "openingHours": "Daily 08:00 – 17:00 (last entry ~16:00)",
+    "tickets": {
+      "egyptians": "EGP 60 (Adult)",
+      "foreigners": "EGP 550 (Adult — includes Mohamed Ali Mosque & Citadel grounds)",
+      "students": "Egyptians EGP 30 / Foreigners EGP 275",
+      "studentEligibility": "Valid student ID required. Children under 6 enter free."
+    },
+    "address": "Salah Salem St, Al Abageyah, El Khalifa, Cairo Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Modest dress required when entering Mohamed Ali Mosque (shoulders and knees covered; remove shoes or use covers).",
+      "photography": "Free standard mobile phone photography.",
+      "religiousEtiquette": "Maintain quiet respect inside active prayer spaces.",
+      "accessibility": "Courtyard pathways are paved with mild slopes; select historic interiors include steps.",
+      "otherInstructions": "Cashless payment (Visa/Mastercard) at Citadel ticket gate."
+    },
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "mohamed-ali-mosque": {
+    "openingHours": "Daily 08:00 – 17:00 (included with Cairo Citadel entry; last entry ~16:00)",
+    "tickets": {
+      "egyptians": "EGP 60 (Citadel complex entry)",
+      "foreigners": "EGP 550 (Citadel complex entry)",
+      "students": "Egyptians EGP 30 / Foreigners EGP 275",
+      "studentEligibility": "Valid student ID required. Children under 6 enter free."
+    },
+    "address": "Inside Salah El-Din Citadel, El Khalifa, Cairo Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Modest attire covering shoulders and knees; remove footwear before stepping on prayer carpets.",
+      "photography": "Mobile phone photography permitted; avoid photographing worshippers.",
+      "religiousEtiquette": "Quiet voices during prayer times.",
+      "accessibility": "Ramp access available into the courtyard; check with attendants for mosque entrance.",
+      "otherInstructions": "Single Citadel gate ticket covers mosque entry."
+    },
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "cairo-baron-empain-palace": {
+    "openingHours": "Daily 09:00 – 18:00",
+    "tickets": {
+      "egyptians": "EGP 60 (Adult)",
+      "foreigners": "EGP 220 (General entry); optional roof panorama add-on EGP 120",
+      "students": "Egyptians EGP 30 / Foreigners EGP 110",
+      "studentEligibility": "Valid student ID required. Children under 6 enter free."
+    },
+    "address": "El-Orouba St, Heliopolis, Cairo Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Casual comfortable attire.",
+      "photography": "Non-flash mobile photography allowed inside palace exhibits.",
+      "religiousEtiquette": "Do not lean on restored balconies or historic frescoes.",
+      "accessibility": "Gardens are accessible; palace upper floors and roof require climbing staircases.",
+      "otherInstructions": "Contactless card payments favored at Ministry ticket counter."
+    },
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "cairo-manial-palace": {
+    "openingHours": "Daily 09:00 – 17:00 (ticket window closes ~16:00)",
+    "tickets": {
+      "egyptians": "EGP 60 (Adult)",
+      "foreigners": "EGP 220 (Adult)",
+      "students": "Egyptians EGP 20 / Foreigners EGP 110",
+      "studentEligibility": "Valid student ID required. Children under 6 enter free."
+    },
+    "address": "1 Al-Saray St, Al-Manial, Roda Island, Cairo Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Comfortable walking attire suitable for gardens and indoor halls.",
+      "photography": "Non-flash mobile photography permitted.",
+      "religiousEtiquette": "Respect prayer mosque section etiquette inside the palace grounds.",
+      "accessibility": "Garden paths are flat; historic palace halls include steps.",
+      "otherInstructions": "Cashless payment preferred at entrance."
+    },
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "cairo-museum-of-islamic-art": {
+    "openingHours": "Daily 09:00 – 17:00 (ticket office closes 16:00; Ramadan 09:00 – 15:30)",
+    "tickets": {
+      "egyptians": "EGP 20 (Adult)",
+      "foreigners": "EGP 340 (Adult)",
+      "students": "Egyptians EGP 10 / Foreigners EGP 170",
+      "studentEligibility": "Valid student ID required (under age 24). Children under 6 enter free."
+    },
+    "address": "Port Said St, Bab Al-Khalq, Cairo Governorate",
+    "officialWebsite": "https://egymonuments.gov.eg/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Casual comfortable museum attire.",
+      "photography": "Personal mobile photography without flash.",
+      "religiousEtiquette": "Quiet voices around sacred calligraphy and Quran manuscript galleries.",
+      "accessibility": "Modernized ground-floor halls and accessible entrances.",
+      "otherInstructions": "Cashless card payment required at state museum counters."
+    },
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "cairo-al-muizz-street": {
+    "openingHours": "Daily 09:00 – 17:00 (monument interiors; street itself is publicly accessible all day)",
+    "tickets": {
+      "egyptians": "Verify local monument pass at booth",
+      "foreigners": "EGP 220 (joint historic monument complex pass; separate ticket for Bayt al-Suhaymi)",
+      "students": "Foreigners EGP 110 (with valid student ID)",
+      "studentEligibility": "Valid student ID required. Walking the pedestrian street itself is free."
+    },
+    "address": "Al-Muizz li-Din Allah St, El-Gamaliya, Islamic Cairo",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Modest dress recommended when entering historic mosques and madrasas.",
+      "photography": "Free mobile photography outdoors; respectful etiquette inside active mosques.",
+      "religiousEtiquette": "Remove footwear inside prayer halls.",
+      "accessibility": "Paved pedestrian lane; historic doors have thresholds and steps.",
+      "otherInstructions": "Card payment accepted at main Ministry monument booths."
+    },
+    "lastUpdatedNote": "Verified via published Cairo monument pass rates (2025–2026)."
+  },
+  "cairo-old-cairo-religious-complex": {
+    "openingHours": "Daily 09:00 – 16:00 (adjacent Coptic Museum: 09:00 – 17:00)",
+    "tickets": {
+      "egyptians": "Free (churches & synagogue); separate ticket for Coptic Museum",
+      "foreigners": "Free (Hanging Church, St. Sergius & Ben Ezra); Coptic Museum: EGP 280",
+      "students": "Free (religious sites); Coptic Museum: Foreign EGP 140",
+      "studentEligibility": "Valid student ID required for Coptic Museum discount."
+    },
+    "address": "Mar Girgis St, Old Cairo (Coptic Cairo), Cairo Governorate",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Modest attire covering shoulders and knees required for active churches, mosque, and synagogue.",
+      "photography": "Quiet respectful photography; avoid flash or interrupting religious services.",
+      "religiousEtiquette": "Maintain silence inside active worship sanctuaries.",
+      "accessibility": "Stone walkways and steps up to the Hanging Church entrance.",
+      "otherInstructions": "Directly accessible via Mar Girgis Metro Station (Line 1)."
+    },
+    "lastUpdatedNote": "Verified via published Old Cairo / Coptic Museum visitor guidance (2025–2026)."
+  },
+  "cairo-tower": {
+    "openingHours": "Daily 09:00 – 00:00 (subject to occasional maintenance updates — confirm before arrival)",
+    "tickets": {
+      "egyptians": "Verify current local observation deck rate at gate",
+      "foreigners": "EGP 350 (Adult general observation deck)",
+      "students": "Verify on-site (children under 6 enter free)",
+      "studentEligibility": "Children under 6 enter free. Check locally for current maintenance notices."
+    },
+    "address": "Kasr El Nile St, Gezira Island, Zamalek, Cairo Governorate",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified from published Cairo Tower observation deck rates; check locally for maintenance schedules."
+  },
+  "karnak-temple": {
+    "openingHours": "Daily 06:00 – 17:00",
+    "tickets": {
+      "egyptians": "EGP 40 (Adult)",
+      "foreigners": "EGP 600 (Adult)",
+      "students": "Egyptians EGP 20 / Foreigners EGP 300",
+      "studentEligibility": "Valid student ID required (up to age 24). Children under 6 enter free."
+    },
+    "address": "Karnak, East Bank, Luxor Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Lightweight sun protection, hat, sunglasses, and comfortable walking shoes.",
+      "photography": "Free personal mobile photography; no tripods without permit.",
+      "religiousEtiquette": "Do not touch painted column reliefs.",
+      "accessibility": "Mostly flat packed earth and stone paths across the open complex.",
+      "otherInstructions": "Cashless ticket windows (Visa/Mastercard required)."
+    },
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "luxor-temple": {
+    "openingHours": "Daily 06:00 – 20:00 (often open until 21:00 for illuminated evening views)",
+    "tickets": {
+      "egyptians": "EGP 40 (Adult)",
+      "foreigners": "EGP 500 (Adult)",
+      "students": "Egyptians EGP 20 / Foreigners EGP 250",
+      "studentEligibility": "Valid student ID required (up to age 24). Children under 6 enter free."
+    },
+    "address": "Corniche El-Nile, East Bank, Luxor Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Comfortable walking attire; evening visits are cooler.",
+      "photography": "Free personal mobile photography.",
+      "religiousEtiquette": "Respect Abu Haggag Mosque situated atop the temple court.",
+      "accessibility": "Accessible paved walkways through main courtyards.",
+      "otherInstructions": "Cashless card payment required at the gate."
+    },
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "valley-of-the-kings": {
+    "openingHours": "Daily 06:00 – 17:00",
+    "tickets": {
+      "egyptians": "EGP 60 (Adult — 3 standard open tombs)",
+      "foreigners": "EGP 750 (Adult — 3 tombs); add-ons: Tutankhamun EGP 700, Ramesses V/VI EGP 220, Seti I EGP 2,000",
+      "students": "Egyptians EGP 30 / Foreigners EGP 375 (Tutankhamun add-on: EGP 350)",
+      "studentEligibility": "Valid student ID required (up to age 24). Electric taf-taf shuttle sold separately."
+    },
+    "address": "West Bank, Luxor Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Breathable clothing, sun hat, plenty of water, and grippy shoes for wooden tomb ramps.",
+      "photography": "Mobile phone photography permitted in most tombs without flash; dedicated DSLR permits cost extra.",
+      "religiousEtiquette": "No touching painted walls, leaning on glass, or shouting inside burial chambers.",
+      "accessibility": "Electric shuttle runs from visitor center; tomb interiors have descending stepped ramps.",
+      "otherInstructions": "Cashless ticket windows (Visa/Mastercard required). Special tombs require separate add-on tickets."
+    },
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "luxor-mortuary-temple-of-hatshepsut": {
+    "openingHours": "Daily 06:00 – 17:00",
+    "tickets": {
+      "egyptians": "EGP 40 (Adult)",
+      "foreigners": "EGP 440 (Adult)",
+      "students": "Egyptians EGP 20 / Foreigners EGP 220",
+      "studentEligibility": "Valid student ID required (up to age 24). Children under 6 enter free."
+    },
+    "address": "Deir el-Bahari, West Bank, Luxor Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Strong sun protection recommended (very little shade on terraces).",
+      "photography": "Free personal mobile photography without flash.",
+      "religiousEtiquette": "Respect conservation barriers along painted sanctuaries.",
+      "accessibility": "Shuttle connects ticket center to base; upper terraces involve long inclined ramps.",
+      "otherInstructions": "Cashless card payment required at gate."
+    },
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "luxor-valley-of-the-queens": {
+    "openingHours": "Daily 06:00 – 17:00 (last entry ~16:00)",
+    "tickets": {
+      "egyptians": "Verify local rate at gate",
+      "foreigners": "EGP 220 (Adult — standard tombs); Nefertari (QV66) separate ticket EGP 2,500",
+      "students": "Foreigners EGP 110 (with valid student ID)",
+      "studentEligibility": "Valid student ID required (up to age 24). QV66 access is strictly time-limited."
+    },
+    "address": "West Bank, Luxor Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "luxor-colossi-of-memnon": {
+    "openingHours": "Open 24/7 (unfenced roadside landmark)",
+    "tickets": {
+      "egyptians": "Free",
+      "foreigners": "Free",
+      "students": "Free",
+      "studentEligibility": "No ticket required — public roadside archaeological monument."
+    },
+    "address": "West Bank Road, Luxor Governorate",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified free public monument (2025–2026)."
+  },
+  "luxor-luxor-museum": {
+    "openingHours": "Daily split shift: 09:00 – 13:00 & 17:00 – 20:00",
+    "tickets": {
+      "egyptians": "Verify local rate at gate",
+      "foreigners": "EGP 400 (Adult)",
+      "students": "Foreigners EGP 200 (with valid student ID)",
+      "studentEligibility": "Valid student ID required (up to age 24)."
+    },
+    "address": "Corniche El-Nile, East Bank, Luxor Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "luxor-mummification-museum": {
+    "openingHours": "Daily split shift: 09:00 – 13:00 & 17:00 – 20:00",
+    "tickets": {
+      "egyptians": "Verify local rate at gate",
+      "foreigners": "EGP 220 (Adult)",
+      "students": "Foreigners EGP 110 (with valid student ID)",
+      "studentEligibility": "Valid student ID required (up to age 24)."
+    },
+    "address": "Corniche El-Nile, East Bank, Luxor Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "abu-simbel": {
+    "openingHours": "Daily 06:00 – 17:00",
+    "tickets": {
+      "egyptians": "EGP 30.50 (Standard); Sun Festival days (Feb 22 & Oct 22): EGP 60",
+      "foreigners": "EGP 822 (Standard); Sun Festival days (Feb 22 & Oct 22): EGP 1,272",
+      "students": "Egyptians EGP 10.50 / Foreigners EGP 445.50 (Sun Festival: EGP 670.50)",
+      "studentEligibility": "Valid student ID required. Children under 6 enter free."
+    },
+    "address": "Abu Simbel, Lake Nasser, Aswan Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Sun protection, water, and breathable walking attire.",
+      "photography": "Mobile phone photography permitted; no flash inside temple sanctuaries.",
+      "religiousEtiquette": "Do not touch colossal reliefs or sanctuary statues.",
+      "accessibility": "Paved curved path from visitor gate to both temples; flat interior sanctuary floors.",
+      "otherInstructions": "Cashless card payment required at gate windows."
+    },
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "philae-temple": {
+    "openingHours": "Daily 07:00 – 16:00",
+    "tickets": {
+      "egyptians": "EGP 40 (Adult — boat transfer separate)",
+      "foreigners": "EGP 550 (Adult — boat transfer separate)",
+      "students": "Egyptians EGP 20 / Foreigners EGP 275",
+      "studentEligibility": "Valid student ID required. Children under 6 enter free."
+    },
+    "address": "Agilkia Island, Aswan Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Light sun-safe clothing and comfortable shoes for stone steps and boat boarding.",
+      "photography": "Free personal mobile photography.",
+      "religiousEtiquette": "Respect ancient carved columns and reliefs.",
+      "accessibility": "Requires motorboat boarding at marina dock; uneven flagstones on the island.",
+      "otherInstructions": "Boat ride from marina is paid separately from the temple entry ticket."
+    },
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "unfinished-obelisk": {
+    "openingHours": "Daily 07:00 – 16:00 (last entry ~15:00)",
+    "tickets": {
+      "egyptians": "Verify local rate at gate",
+      "foreigners": "EGP 220 (Adult)",
+      "students": "Foreigners EGP 110",
+      "studentEligibility": "Valid student ID required. Children under 6 enter free."
+    },
+    "address": "Northern Quarries, Aswan Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "aswan-edfu-temple": {
+    "openingHours": "Daily 07:00 – 16:00 / 17:00",
+    "tickets": {
+      "egyptians": "EGP 40 (Adult)",
+      "foreigners": "EGP 550 (Adult)",
+      "students": "Egyptians EGP 20 / Foreigners EGP 275",
+      "studentEligibility": "Valid student ID required. Children under 6 enter free."
+    },
+    "address": "Edfu, West Bank, Aswan Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "aswan-kom-ombo-temple": {
+    "openingHours": "Daily 07:00 – 20:00",
+    "tickets": {
+      "egyptians": "EGP 40 (Adult — includes Crocodile Museum)",
+      "foreigners": "EGP 450 (Adult — includes Crocodile Museum)",
+      "students": "Egyptians EGP 20 / Foreigners EGP 225",
+      "studentEligibility": "Valid student ID required. Children under 6 enter free."
+    },
+    "address": "Corniche El-Nile, Kom Ombo, Aswan Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "aswan-crocodile-museum": {
+    "openingHours": "Daily 07:00 – 20:00",
+    "tickets": {
+      "egyptians": "EGP 40 (joint ticket with Kom Ombo Temple)",
+      "foreigners": "EGP 450 (joint ticket with Kom Ombo Temple)",
+      "students": "Egyptians EGP 20 / Foreigners EGP 225",
+      "studentEligibility": "Valid student ID required. Joint admission covers both temple and museum."
+    },
+    "address": "Kom Ombo Temple Complex, Aswan Governorate",
+    "officialWebsite": "https://egymonuments.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "aswan-nubia-museum": {
+    "openingHours": "Sat–Wed 09:00 – 16:00; Thu–Fri 09:00 – 16:00 & 18:00 – 20:00",
+    "tickets": {
+      "egyptians": "Verify local rate at gate",
+      "foreigners": "EGP 400 (Adult)",
+      "students": "Foreigners EGP 200",
+      "studentEligibility": "Valid student ID required. Children under 6 enter free."
+    },
+    "address": "Abtal El-Tahrir St, Aswan Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "aswan-elephantine-island": {
+    "openingHours": "Daily 08:00 – 16:00 (last entry ~15:30)",
+    "tickets": {
+      "egyptians": "Verify local rate at gate",
+      "foreigners": "EGP 200 (Adult — regulated ruins & museum zone)",
+      "students": "Foreigners EGP 100",
+      "studentEligibility": "Valid student ID required. Ferry ride across the Nile is paid separately."
+    },
+    "address": "Elephantine Island, Aswan Governorate",
+    "officialWebsite": "https://mota.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "aswan-qubbet-el-hawa-tombs": {
+    "openingHours": "Daily 07:00 – 16:00",
+    "tickets": {
+      "egyptians": "Verify local rate at gate",
+      "foreigners": "EGP 200 (Adult)",
+      "students": "Foreigners EGP 100",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "West Bank, Aswan Governorate",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via published Ministry antiquities rates (2025–2026)."
+  },
+  "qaitbay-citadel": {
+    "openingHours": "Daily 09:00 – 19:00 / 20:00 (ticket window closes earlier)",
+    "tickets": {
+      "egyptians": "EGP 60 (Adult)",
+      "foreigners": "EGP 200 (Adult)",
+      "students": "Egyptians EGP 30 / Foreigners EGP 100",
+      "studentEligibility": "Valid student ID required (under age 24). Children under 6 enter free."
+    },
+    "address": "As Sayalah Sharq, Al Gomrok, Alexandria Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "kom-el-shoqafa": {
+    "openingHours": "Daily 09:00 – 16:00 / 17:00",
+    "tickets": {
+      "egyptians": "EGP 30 (Adult)",
+      "foreigners": "EGP 200 (Adult)",
+      "students": "Egyptians EGP 10 / Foreigners EGP 100",
+      "studentEligibility": "Valid student ID required (under age 24). Children under 6 enter free."
+    },
+    "address": "Ras El-Tin, Karmouz, Alexandria Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "pompeys-pillar": {
+    "openingHours": "Daily 09:00 – 17:00",
+    "tickets": {
+      "egyptians": "EGP 20 (Adult)",
+      "foreigners": "EGP 200 (Adult)",
+      "students": "Egyptians EGP 5 / Foreigners EGP 100",
+      "studentEligibility": "Valid student ID required. Children under 6 enter free."
+    },
+    "address": "Al-Amoud El-Sawari St, Karmouz, Alexandria Governorate",
+    "officialWebsite": "https://mota.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "alexandria-kom-el-dikka": {
+    "openingHours": "Daily 09:00 – 17:00",
+    "tickets": {
+      "egyptians": "EGP 20 (Adult)",
+      "foreigners": "EGP 200 (Adult)",
+      "students": "Egyptians EGP 10 / Foreigners EGP 100",
+      "studentEligibility": "Valid student ID required. Children under 6 enter free."
+    },
+    "address": "Yousef El-Seddik St, Kom el-Dikka, Alexandria Governorate",
+    "officialWebsite": "https://mota.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "alexandria-bibliotheca-alexandrina": {
+    "openingHours": "Sun–Thu 09:30 – 17:00 (check weekend gallery closures)",
+    "tickets": {
+      "egyptians": "EGP 10–50 (subsidized library/museum passes)",
+      "foreigners": "EGP 150 (Main Library); EGP 300 (Inclusive pass with Antiquities & Manuscripts Museums)",
+      "students": "Foreigners EGP 20 (Main) / EGP 120 (Inclusive)",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "El-Gaish Rd, Al Azaritah, Alexandria Governorate",
+    "officialWebsite": "https://www.bibalex.org/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via published Bibliotheca Alexandrina visitor rates (2025–2026)."
+  },
+  "alexandria-graeco-roman-museum": {
+    "openingHours": "Sun–Thu 09:00 – 17:00; Fri–Sat 09:00 – 20:00 (Ramadan 09:00 – 16:00)",
+    "tickets": {
+      "egyptians": "EGP 40 (Adult)",
+      "foreigners": "EGP 400 (Adult)",
+      "students": "Egyptians EGP 20 / Foreigners EGP 200",
+      "studentEligibility": "Valid student ID required. Children under 6 enter free."
+    },
+    "address": "El-Mathaf St, Al-Attarin, Alexandria Governorate",
+    "officialWebsite": "https://egymonuments.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "alexandria-alexandria-national-museum": {
+    "openingHours": "Daily 09:00 – 17:00 (last entry 16:00; Ramadan 09:00 – 15:00)",
+    "tickets": {
+      "egyptians": "EGP 20 (Adult)",
+      "foreigners": "EGP 220 (Adult)",
+      "students": "Egyptians EGP 5 / Foreigners EGP 110",
+      "studentEligibility": "Valid student ID required (under age 24). Children under 6 enter free."
+    },
+    "address": "110 El-Horreya Rd, Bab Sharqi, Alexandria Governorate",
+    "officialWebsite": "https://egymonuments.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "alexandria-montaza-palace-and-gardens": {
+    "openingHours": "Daily 08:00 – 00:00 (Royal Gardens; palace interiors generally closed)",
+    "tickets": {
+      "egyptians": "Nominal gate/parking tariff (check locally)",
+      "foreigners": "Approx. EGP 25+ garden entry (vehicle/zone fees vary locally)",
+      "students": "Check on-site",
+      "studentEligibility": "Tariffs managed locally by Montaza authority."
+    },
+    "address": "Al-Montazah, Alexandria Governorate",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified from published Montaza Palace gardens visitor information (2025–2026)."
+  },
+  "dendera-temple": {
+    "openingHours": "Daily 07:00 – 17:00 (last entry ~16:00)",
+    "tickets": {
+      "egyptians": "EGP 20 (Adult)",
+      "foreigners": "EGP 300 (Main temple); optional Roof EGP 100 / Crypt EGP 100",
+      "students": "Egyptians EGP 10 / Foreigners EGP 150",
+      "studentEligibility": "Valid student ID required. Children under 6 enter free."
+    },
+    "address": "Dendera, Qena Governorate",
+    "officialWebsite": "https://egymonuments.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.gov.eg (2025–2026 rates)."
+  },
+  "abydos-seti-i": {
+    "openingHours": "Daily 07:00 – 17:00 (last entry ~16:00)",
+    "tickets": {
+      "egyptians": "EGP 10 (Adult)",
+      "foreigners": "EGP 260 (Adult)",
+      "students": "Egyptians EGP 5 / Foreigners EGP 130",
+      "studentEligibility": "Valid student ID required. Children under 6 enter free."
+    },
+    "address": "El-Balyana, Abydos, Sohag Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "saint-catherine": {
+    "openingHours": "Sat–Thu 08:45 – 11:30 (Closed Fri, Sun & major Greek Orthodox feasts)",
+    "tickets": {
+      "egyptians": "Free pilgrimage entry (protectorate checkpoint fees may apply)",
+      "foreigners": "Free church entry; Protectorate checkpoint fee approx. EGP 200–250",
+      "students": "Free church entry",
+      "studentEligibility": "Strict modest dress enforced (shoulders & knees covered)."
+    },
+    "address": "Saint Catherine, South Sinai Governorate",
+    "visitorStatus": "open",
+    "guidelines": {
+      "dressCode": "Strict modest dress required for both men and women (shoulders and knees fully covered).",
+      "photography": "Permitted outdoors; forbidden inside the church sanctuary and icon rooms.",
+      "religiousEtiquette": "Active monastery — maintain quiet reverence at all times.",
+      "accessibility": "Stone steps and uneven mountain paths.",
+      "otherInstructions": "Check Greek Orthodox feast calendar for closures before traveling."
+    },
+    "lastUpdatedNote": "Verified via published Saint Catherine Monastery & Protectorate guidance (2025–2026)."
+  },
+  "south-sinai-ras-muhammad-national-park": {
+    "openingHours": "Daily 07:00 – 17:00",
+    "tickets": {
+      "egyptians": "Verify local protectorate rate",
+      "foreigners": "Approx. USD $5 per person (plus vehicle fee $5–$10; often included in tours)",
+      "students": "Check at park checkpoint",
+      "studentEligibility": "National park fee collected at checkpoint or via licensed excursion operators."
+    },
+    "address": "Southern tip of Sinai Peninsula, South Sinai Governorate",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified from published Egypt protected area gate fees (2025–2026)."
+  },
+  "red-sea-wadi-el-gemal-protectorate": {
+    "openingHours": "Daily sunrise to sunset",
+    "tickets": {
+      "egyptians": "Verify local protectorate rate",
+      "foreigners": "Approx. USD $10 per person (often bundled into authorized safari/boat trips)",
+      "students": "Check at ranger station",
+      "studentEligibility": "Managed under Egyptian Environmental Affairs Agency."
+    },
+    "address": "South of Marsa Alam, Red Sea Governorate",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified from published protected area visitor guidance (2025–2026)."
+  },
+  "siwa-oracle-temple": {
+    "openingHours": "Daily 09:00 – 17:00",
+    "tickets": {
+      "egyptians": "Verify local rate at gate",
+      "foreigners": "EGP 120 (Adult)",
+      "students": "Foreigners EGP 60",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Aghurmi Village, Siwa Oasis, Matruh Governorate",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via published Egypt travel/Ministry rates (2025–2026)."
+  },
+  "wadi-el-hitan": {
+    "openingHours": "Daily 08:00 – 16:00 / 17:00 (must exit before dark)",
+    "tickets": {
+      "egyptians": "Verify local protectorate rate",
+      "foreigners": "Approx. EGP 300–400 (~USD $10–$15 equivalent incl. Fossil Museum)",
+      "students": "Check at reserve gate",
+      "studentEligibility": "4x4 vehicle recommended on desert tracks."
+    },
+    "address": "Wadi El-Rayan Protected Area, Fayoum Governorate",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified from published protected area rates (2025–2026)."
+  },
+  "fayoum-wadi-el-rayan-protectorate": {
+    "openingHours": "Daily 08:00 – 17:00 (exit before dark)",
+    "tickets": {
+      "egyptians": "Verify local protectorate rate",
+      "foreigners": "Approx. EGP 200 (plus ~EGP 50 vehicle entry)",
+      "students": "Check at gate",
+      "studentEligibility": "Protectorate fee paid at reserve checkpoint."
+    },
+    "address": "Wadi El-Rayan, Fayoum Governorate",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified from published protected area fees (2025–2026)."
+  },
+  "fayoum-hawara-pyramid": {
+    "openingHours": "Daily 08:00 – 17:00",
+    "tickets": {
+      "egyptians": "Verify local rate at gate",
+      "foreigners": "EGP 150 (Adult)",
+      "students": "Foreigners EGP 75",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Hawara, Fayoum Governorate",
+    "officialWebsite": "https://mota.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "fayoum-lahun-pyramid": {
+    "openingHours": "Daily 08:00 – 17:00",
+    "tickets": {
+      "egyptians": "Verify local rate at gate",
+      "foreigners": "EGP 150 (Adult)",
+      "students": "Foreigners EGP 75",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "El-Lahun, Fayoum Governorate",
+    "officialWebsite": "https://mota.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "fayoum-karanis-kom-oshim": {
+    "openingHours": "Daily 08:00 – 17:00",
+    "tickets": {
+      "egyptians": "Verify local rate at gate",
+      "foreigners": "EGP 150 (Adult — ruins separate from Kom Oshim Museum)",
+      "students": "Foreigners EGP 75",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Kom Oshim, Fayoum Governorate",
+    "officialWebsite": "https://mota.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "fayoum-kom-oshim-museum": {
+    "openingHours": "Daily 09:00 – 15:00 / 16:00",
+    "tickets": {
+      "egyptians": "EGP 10 (Adult)",
+      "foreigners": "EGP 100 (Adult)",
+      "students": "Egyptians EGP 5 / Foreigners EGP 50",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Cairo–Fayoum Desert Rd, Kom Oshim, Fayoum Governorate",
+    "officialWebsite": "https://mota.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "beni-hasan-tombs": {
+    "openingHours": "Daily 08:00 – 16:00 / 17:00",
+    "tickets": {
+      "egyptians": "EGP 10 (Adult)",
+      "foreigners": "EGP 200 (Adult)",
+      "students": "Egyptians EGP 5 / Foreigners EGP 100",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Beni Hasan, Abu Qurqas, Minya Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "minya-tell-el-amarna": {
+    "openingHours": "Daily 08:00 – 16:00 / 17:00",
+    "tickets": {
+      "egyptians": "EGP 10 (Adult)",
+      "foreigners": "EGP 200 (Adult; optional Royal Tomb add-on EGP 120)",
+      "students": "Egyptians EGP 5 / Foreigners EGP 100 (Royal Tomb: EGP 60)",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Tell el-Amarna, Mallawi, Minya Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "minya-tuna-el-gebel": {
+    "openingHours": "Daily 08:00 – 17:00",
+    "tickets": {
+      "egyptians": "Verify local rate at gate",
+      "foreigners": "EGP 200 (Adult)",
+      "students": "Foreigners EGP 100",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Tuna el-Gebel, Mallawi, Minya Governorate",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via published Ministry antiquities rates (2025–2026)."
+  },
+  "minya-mallawi-museum": {
+    "openingHours": "Daily 09:00 – 15:00",
+    "tickets": {
+      "egyptians": "EGP 10 (Adult)",
+      "foreigners": "EGP 120 (Adult)",
+      "students": "Egyptians EGP 5 / Foreigners EGP 60",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Mallawi, Minya Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "meidum-pyramid": {
+    "openingHours": "Daily 08:00 – 17:00",
+    "tickets": {
+      "egyptians": "EGP 10 (Adult)",
+      "foreigners": "EGP 150 (Adult)",
+      "students": "Egyptians EGP 5 / Foreigners EGP 75",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Meidum, El Wasta, Beni Suef Governorate",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via published Ministry antiquities rates (2025–2026)."
+  },
+  "tanis-san-el-hagar": {
+    "openingHours": "Daily 09:00 – 16:00 / 17:00",
+    "tickets": {
+      "egyptians": "EGP 10 (Adult)",
+      "foreigners": "EGP 120 (Adult)",
+      "students": "Egyptians EGP 5 / Foreigners EGP 60",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "San el-Hagar, Sharqia Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "sharqia-tell-basta": {
+    "openingHours": "Daily 09:00 – 17:00 (Summer until ~18:00; museum 09:00 – 16:00)",
+    "tickets": {
+      "egyptians": "EGP 10 (Adult)",
+      "foreigners": "EGP 150 (Adult)",
+      "students": "Egyptians EGP 5 / Foreigners EGP 75",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Zagazig, Sharqia Governorate",
+    "officialWebsite": "https://egymonuments.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "hibis-temple": {
+    "openingHours": "Daily 08:00 – 17:00",
+    "tickets": {
+      "egyptians": "EGP 10 (Adult)",
+      "foreigners": "EGP 180 (Adult)",
+      "students": "Egyptians EGP 5 / Foreigners EGP 90",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Kharga Oasis, New Valley Governorate",
+    "officialWebsite": "https://mota.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "new-valley-bagawat-necropolis": {
+    "openingHours": "Daily 08:00 – 17:00",
+    "tickets": {
+      "egyptians": "Verify local rate at gate",
+      "foreigners": "EGP 120 (Adult)",
+      "students": "Foreigners EGP 60",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Kharga Oasis, New Valley Governorate",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via published Ministry antiquities rates (2025–2026)."
+  },
+  "new-valley-qasr-dush": {
+    "openingHours": "Daily 08:00 – 17:00",
+    "tickets": {
+      "egyptians": "Verify local rate at gate",
+      "foreigners": "EGP 100 (Adult)",
+      "students": "Foreigners EGP 50",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Baris Oasis, New Valley Governorate",
+    "officialWebsite": "https://mota.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "new-valley-qasr-el-ghueita": {
+    "openingHours": "Daily 08:00 – 17:00",
+    "tickets": {
+      "egyptians": "EGP 10 (Adult)",
+      "foreigners": "EGP 100 (Adult)",
+      "students": "Egyptians EGP 5 / Foreigners EGP 50",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Kharga Oasis, New Valley Governorate",
+    "officialWebsite": "https://mota.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "new-valley-el-nadoura-temple": {
+    "openingHours": "Daily 08:00 – 17:00",
+    "tickets": {
+      "egyptians": "EGP 10 (Adult)",
+      "foreigners": "EGP 100 (Adult)",
+      "students": "Egyptians EGP 5 / Foreigners EGP 50",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Kharga Oasis, New Valley Governorate",
+    "officialWebsite": "https://mota.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "new-valley-qasr-el-zayyan": {
+    "openingHours": "Daily 08:00 – 17:00",
+    "tickets": {
+      "egyptians": "EGP 10 (Adult)",
+      "foreigners": "EGP 100 (Adult)",
+      "students": "Egyptians EGP 5 / Foreigners EGP 50",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Kharga Oasis, New Valley Governorate",
+    "officialWebsite": "https://mota.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "new-valley-white-desert-national-park": {
+    "openingHours": "Open 24 hours (accessible via permitted 4x4 safaris)",
+    "tickets": {
+      "egyptians": "Verify local protectorate permit rate",
+      "foreigners": "Approx. USD $10 per person (usually arranged via licensed safari permits)",
+      "students": "Check with licensed safari operator",
+      "studentEligibility": "Ranger checkpoints operate at reserve entrance."
+    },
+    "address": "Farafra, New Valley Governorate",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified from published protected area rates (2025–2026)."
+  },
+  "sohag-sohag-national-museum": {
+    "openingHours": "Daily 09:00 – 15:00 (last entry ~14:30)",
+    "tickets": {
+      "egyptians": "EGP 20 (Adult)",
+      "foreigners": "EGP 150 (Adult)",
+      "students": "Egyptians EGP 10 / Foreigners EGP 75",
+      "studentEligibility": "Valid student ID required. Children under 6 enter free."
+    },
+    "address": "Corniche El-Nile, Sohag Governorate",
+    "officialWebsite": "https://egymonuments.com/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities / egymonuments.com (2025–2026 rates)."
+  },
+  "sohag-red-monastery": {
+    "openingHours": "Daily 09:00 – 17:00",
+    "tickets": {
+      "egyptians": "Free (active Coptic monastery; small donations customary)",
+      "foreigners": "Free (donations welcome for caretakers)",
+      "students": "Free",
+      "studentEligibility": "Modest dress requested."
+    },
+    "address": "West of Sohag, Sohag Governorate",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified active monastery visitor guidance (2025–2026)."
+  },
+  "sohag-white-monastery": {
+    "openingHours": "Daily 09:00 – 17:00",
+    "tickets": {
+      "egyptians": "Free (active Coptic monastery; donations customary)",
+      "foreigners": "Free",
+      "students": "Free",
+      "studentEligibility": "Modest dress requested."
+    },
+    "address": "West of Sohag, Sohag Governorate",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified active monastery visitor guidance (2025–2026)."
+  },
+  "kafr-el-sheikh-kafr-el-sheikh-museum": {
+    "openingHours": "Daily 09:00 – 16:00 (ticket office closes ~15:00)",
+    "tickets": {
+      "egyptians": "EGP 20 (Adult)",
+      "foreigners": "EGP 220 (Adult)",
+      "students": "Egyptians EGP 10 / Foreigners EGP 110",
+      "studentEligibility": "Valid student ID required. Children under 6 enter free."
+    },
+    "address": "San'aa Park, Kafr El Sheikh Governorate",
+    "officialWebsite": "https://egymonuments.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "gharbia-tanta-museum": {
+    "openingHours": "Daily 09:00 – 15:00",
+    "tickets": {
+      "egyptians": "EGP 20 (Adult)",
+      "foreigners": "EGP 150 (Adult)",
+      "students": "Egyptians EGP 10 / Foreigners EGP 75",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Moheb St, Tanta, Gharbia Governorate",
+    "officialWebsite": "https://mota.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "suez-suez-national-museum": {
+    "openingHours": "Daily 09:00 – 15:00 (ticket windows close ~14:00)",
+    "tickets": {
+      "egyptians": "EGP 20 (Adult)",
+      "foreigners": "EGP 180 (Adult)",
+      "students": "Egyptians EGP 10 / Foreigners EGP 90",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "23 July St, Port Tawfik, Suez Governorate",
+    "officialWebsite": "https://egymonuments.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  },
+  "ismailia-ismailia-museum": {
+    "openingHours": "Daily 09:00 – 15:00",
+    "tickets": {
+      "egyptians": "EGP 10 (Adult)",
+      "foreigners": "EGP 100 (Adult)",
+      "students": "Egyptians EGP 5 / Foreigners EGP 50",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Mohamed Ali St, Ismailia Governorate",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via published Ministry museum rates (2025–2026)."
+  },
+  "beheira-qaitbay-citadel-in-rosetta": {
+    "openingHours": "Daily 08:30 – 16:00 (last entry ~15:00)",
+    "tickets": {
+      "egyptians": "EGP 10 (Adult)",
+      "foreigners": "EGP 30–100 (individual site or city monuments pass)",
+      "students": "Egyptians EGP 5 / Foreigners EGP 15–50",
+      "studentEligibility": "Valid student ID required."
+    },
+    "address": "Rosetta (Rashid), Beheira Governorate",
+    "officialWebsite": "https://mota.gov.eg/",
+    "visitorStatus": "open",
+    "lastUpdatedNote": "Verified via Ministry of Tourism & Antiquities (2025–2026 rates)."
+  }
+}

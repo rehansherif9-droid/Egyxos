@@ -64,14 +64,19 @@ export const Navbar: React.FC<NavbarProps> = ({
     <header className="relative z-40 w-full">
       <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-4 sm:gap-8 px-6 sm:px-10 md:px-14 py-5">
         {/* Zone 1: Single-line brand wordmark matching Reference 1–4 */}
-        <button
-          type="button"
-          onClick={() => handleNav('home')}
-          className="egyxos-focus font-display font-extrabold text-[1.65rem] sm:text-[1.95rem] tracking-[-0.025em] text-[#0a0a0a] whitespace-nowrap shrink-0 cursor-pointer leading-none"
-          style={lang === 'ar' ? { fontFamily: 'var(--font-arabic)' } : undefined}
-        >
-          {t.brandName}
-        </button>
+       <button
+         type="button"
+         onClick={() => handleNav('home')}
+         className="egyxos-focus flex items-center gap-2 font-display font-extrabold text-[1.65rem] sm:text-[1.95rem] tracking-[-0.025em] text-[#0a0a0a] whitespace-nowrap shrink-0 cursor-pointer leading-none"
+         style={lang === 'ar' ? { fontFamily: 'var(--font-arabic)' } : undefined}
+       >
+         <img
+           src="/assets/favicon.png"
+           alt="EGYXOS Logo"
+           className="h-10 w-10 object-contain"
+        />
+        {t.brandName}
+  </button>
 
         {/* Zone 2: Clean typographic single-line navigation links */}
         <nav
